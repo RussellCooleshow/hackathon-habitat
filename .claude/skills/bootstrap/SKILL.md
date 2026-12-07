@@ -11,8 +11,8 @@ Goal: anyone (human or agent) can clone the repo, run one command, and know whet
 2. Propose the smallest stack that meets the acceptance criteria and the team's skills. Ask the
    human to confirm; record it as a decision (`docs/decisions/NNNN-stack.md`) with rejected
    alternatives. Prefer the standard library and the platform's default tooling.
-3. Create the skeleton: one runnable entry point, one real test of the first acceptance criterion
-   (it may fail until Implement makes it pass), and a README section "Run it".
+3. Create the skeleton: one runnable entry point, one smoke test that proves it starts and
+   answers (acceptance criteria get their tests in Implement), and a README section "Run it".
 4. Create **one verify command** (for example `make check`, `npm run check`, `./gradlew check`) that
    runs formatting check, static checks and all tests, and exits non-zero on any failure.
 5. Add CI that runs exactly the verify command on every push and pull request
